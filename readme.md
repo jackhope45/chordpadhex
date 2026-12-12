@@ -50,13 +50,11 @@ Es ist kein Server und keine Installation nötig – alles läuft lokal im Brows
 .
 ├── index.html      # Die komplette App (Single File)
 ├── assets/         # Screenshots
-├── Files/          # Anleitung & Handbuch
-└── Backup/         # Ältere Versionen & Presets
 ```
 
 ## 📚 Dokumentation
 
-Die ausführliche Anleitung liegt unter `Files/ChordPadHEX_Anleitung.pdf`, zusätzlich gibt es ein interaktives Handbuch (`Files/chordpadhex_interaktives_handbuch_referenz.html`).
+Die ausführliche Anleitung ist in Arbeit.
 
 ## 🛠 Entwicklung
 
