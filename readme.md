@@ -6,15 +6,16 @@
 
 ## ✨ Features
 
-- **Chord Pads** – Akkorde auf hexagonalen Pads anordnen und per Maus/Tastatur spielen
+- **Chord Pads** – Akkorde auf Matrix Pads anordnen und per Maus/Tastatur spielen oder per MIDI triggern.
 - **Arpeggiator** – Pads als Arpeggios mit Pattern, Geschwindigkeit und Oktaven
 - **Sequenzer** – Step-Sequencer mit Preset-Speicherung (JSON)
 - **Pianoroll** – Noten visuell bearbeiten
 - **Drum-Section** – Drum-Pads und Patterns
 - **Keyboard** – eingebautes Keyboard zum direkten Spielen
 - **MIDI Player & MIDI Trigger** – MIDI-Wiedergabe und Trigger-Matrix
+- **MIDI File Import** – MIDI-Import für Pads Akkorde
 - **Web MIDI** – direkte Anbindung an externe Hardware (Synths, MIDI-Interfaces)
-- **UMR-Modus** – Variante `ChordPadHEX_UMR12`
+- **UMR-Modus** – Universal Midi Remote
 
 ![Volle Oberfläche](assets/screenshot-full.png)
 
@@ -58,8 +59,10 @@ Die ausführliche Anleitung ist in Arbeit.
 
 ## 🛠 Entwicklung
 
-Die App ist bewusst eine einzelne HTML-Datei – CSS und JavaScript sind inline enthalten. Änderungen einfach direkt in `index.html` machen und im Browser testen. Eine Kopie der aktuellen Version vor größeren Änderungen in `Backup/` ablegen.
+Die App ist bewusst eine einzelne HTML-Datei – CSS und JavaScript sind inline enthalten. Änderungen einfach direkt in `index.html` machen und im Browser testen. Eine Kopie der aktuellen Version am besten vor größeren Änderungen in `Backup/` ablegen.
 
 ---
 
-Getestet unter Windows mit Chrome/Edge. Feedback und Ideen sind willkommen!
+Getestet unter Windows mit Chrome/Edge. Firefox ist nicht MIDI kompatibel... 
+
+Feedback und Ideen sind stets willkommen!
