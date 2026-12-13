@@ -10,6 +10,14 @@ Kein Setup, keine Abhängigkeiten: Datei im Browser öffnen und loslegen.
 4. Schritt HEX Werte z.b in JAMJUM oder M-Vave App eingeben
 5. Speichern und fertig!
 
+Die App wurde zunächst nur entwickelt um Akkord Progressionen zu entwickeln und diese in Hardware Controllern wie z.b JAMJUM JP-1 oder M-Vave SMK 37 Elite im HEX Format speichern zu können.
+
+Wer ein paar Funktionen mehr sucht sollte sich unbedingt auch mal mein neues Repo "chordmatrix2" anschauen.
+
+https://github.com/jackhope45/chordmatrix2
+
+Aber hier mehr über ChordPadHex dem kleinen Bruder von chordmatrix2...
+
 ![Hauptansicht](assets/screenshot-main.png)
 
 ## ✨ Features
