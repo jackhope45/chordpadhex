@@ -1,6 +1,14 @@
 # ChordPadHEX 🎹
 
-**MIDI Chord Generator & Pad Sequencer** – eine eigenständige Single-File-Web-App (`index.html`). Kein Setup, keine Abhängigkeiten: Datei im Browser öffnen und loslegen.
+**MIDI Chord Generator/Converter & Pad Sequencer** – eine eigenständige Single-File-Web-App (`index.html`).
+
+Kein Setup, keine Abhängigkeiten: Datei im Browser öffnen und loslegen.
+
+1. Schritt Akkorde auswählen
+2. Schritt "NOff" wählen ob die Noten mit Intialisierung oder NoteOff gesendet werden
+3. Schritt Pads einzeln oder gesamt kopieren
+4. Schritt HEX Werte z.b in JAMJUM oder M-Vave App eingeben
+5. Speichern und fertig!
 
 ![Hauptansicht](assets/screenshot-main.png)
 
